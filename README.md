@@ -4,7 +4,7 @@
 
 Most QR generators stop at "type a link, get an image". Scan Sphere goes further. A *dynamic* QR code points to a short link, so you can **see how many people scanned it, change where it leads, set an expiry date, or lock it with a password** without ever reprinting the code.
 
-> **Live demo:** _will be added after deployment_
+> **Live demo:** [client-rho-fawn-14.vercel.app](https://client-rho-fawn-14.vercel.app)  
 > **Author:** [Bhoomi Singh](https://github.com/01-bhoomi) · [LinkedIn](https://www.linkedin.com/in/bhoomisingh08/)
 
 ---
